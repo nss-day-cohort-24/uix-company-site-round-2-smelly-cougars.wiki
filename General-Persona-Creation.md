@@ -1,6 +1,8 @@
-Originally there were two personas: a budding artist and a mentor artist. We decided to focus the company on budding artists only, recruiting and employing the mentors internally. We decided this would be best because it would allow for better quality mentorship and easier screening of mentors.
+Originally there were two personas: a budding artist and a mentor artist. We decided to focus the company on budding artists only, recruiting and employing the mentors internally. We decided this would be best because it would allow for better quality mentorship and easier screening of mentors. 
 
-## Persona: Lianna
+We created our persona by combining the common demographic traits, key behaviors, needs and frustrations, and goals of our two interviewees: [Liam](https://github.com/nss-day-cohort-24/uix-company-site-round-2-smelly-cougars/wiki/Liam-Cronin-Interview) and [Dianna](https://github.com/nss-day-cohort-24/uix-company-site-round-2-smelly-cougars/wiki/Dianna-Bailer-Interview).
+
+## Meet Lianna -- The Budding Artist
 
 **Demographics**
 * Current Age: 22

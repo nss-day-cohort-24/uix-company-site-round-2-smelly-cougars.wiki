@@ -2,7 +2,10 @@
 
 ## Table of Contents
 
-1. General Persona Creation
-1. Challenge Statement Creation
-1. Interview Questions
-1. [Refining the Persona](https://github.com/nss-day-cohort-24/uix-company-site-round-2-smelly-cougars/wiki/General-Persona-Creation)
+Jan 22, 2017
+1. [Interview Question Creation]()
+1. Interviews: [Liam]() & [Dianna]()
+1. [General Persona Creation](https://github.com/nss-day-cohort-24/uix-company-site-round-2-smelly-cougars/wiki/General-Persona-Creation)
+1. [Redesigning the Challenge Statement]()
+1. Redesigning the General Wireframe & Site-mapping
+1. Page Assignments

@@ -1,5 +1,6 @@
-We based our interview questions off of the previous challenge statement: 
-_How might we create a community that will help artists build their skill sets and increase self confidence._
+We based our interview questions off of the previous challenge statement:
+
+**How might we create a community that will help artists build their skill sets and increase self confidence.**
 * Ultimate impact: build artist skills and self-confidence
 * Variety of solutions:  remote, online communities; schedule meet-ups online; hangout at art supply places and recruit members with flyers.  “Community” a super-broad solution, in practice you would need to focus on what that community would do - not bad, just would need to keep in mind that you would need to focus your user research and design suggestions on what a community would include. 
 * Constraints and context: artists 

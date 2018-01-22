@@ -13,7 +13,7 @@ We based our interview questions off of the previous challenge statement:
 1. Career background? 
 1. Current job?
 1. What do you enjoy about being a musician? Don't enjoy?
-1. Do you write your own music? D
+1. Do you write your own music?
 1. Do you have writer's block? How do you tackle it?
 1. How do you rate your playing / singing ability on a scale of 1=10?
 1. Are you afraid of anything being an artist?

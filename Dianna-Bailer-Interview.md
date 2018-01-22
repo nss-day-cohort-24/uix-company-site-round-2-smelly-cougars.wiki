@@ -21,7 +21,7 @@ No longer care and are secure as an artist, found a grounded place
 **Do you have any fears around / during performance?** Never had stage fright, never nervous, (confident as a kid), please don’t look at my body on stage, most of the time didn’t care; stage fright came after success #1 female country artist in australia -- living up to the presses and publics expectations, had a panic attack before performance
 * Now: don’t sing on stage as much anymore, don’t get stage fright because she doesn’t take it as seriously as in she does it for the love of it instead of for people’s expectations; making it into a passion and walks on stage and enjoys herself, no one can hurt her anymore
 
-**Does the quality of your equipment affect your performance? **100% yes, example: Cheap guitars as a kid, she saved money and she saved for 3 years and bought a really great guitar and it inspired her to play better and more often, it makes the job a whole lot easier
+**Does the quality of your equipment affect your performance?** 100% yes, example: Cheap guitars as a kid, she saved money and she saved for 3 years and bought a really great guitar and it inspired her to play better and more often, it makes the job a whole lot easier
 
 **Do you know who your fanbase is?** Pretty broad: a lot of young peple - teenage girls, 30’s and 40’s sometimes
 * Now: still the same but they’re older 30’s and 40’s

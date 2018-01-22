@@ -1,5 +1,7 @@
 # General Persona Creation
 
+Originally there were two personas: a budding artist and a mentor artist. We decided to focus the company on budding artists only, recruiting and employing the mentors internally. We decided this would be best because it would allow for better quality mentorship and easier screening of mentors.
+
 ## Persona: Lianna
 
 **Demographics**

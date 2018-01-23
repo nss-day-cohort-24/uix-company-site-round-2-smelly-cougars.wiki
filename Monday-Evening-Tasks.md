@@ -10,6 +10,7 @@
 		* Re-factor HTML for products page
 #### 	Sandy:
 		* Re-factor HTML for product details page
+                * Persona-Style
 #### 	ALL:
 		* Update primary user & customer personas
 	
